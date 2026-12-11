@@ -1,0 +1,141 @@
+.ogr-root { line-height: 1.65; }
+.ogr-root .ogd-main { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+@media (min-width: 1024px) {
+  .ogr-root .ogd-main { padding-bottom: 28px; }
+}
+
+.ogr-workspace {
+  display: block;
+  max-width: 860px;
+  margin-inline: auto;
+}
+.ogr-workspace-main { min-width: 0; }
+
+.ogr-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #cbd5e1;
+  background: transparent;
+  border: none;
+  padding-inline: 8px 10px;
+  min-height: 36px;
+  border-radius: 9px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.16s ease, background 0.16s ease;
+}
+.ogr-back:hover { color: #fff; background: rgba(255,255,255,0.08); }
+.ogr-capsule-title {
+  padding-inline: 8px 11px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #FFE66D;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ogr-back-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 22px;
+  background: linear-gradient(135deg, #FF6B6B, #FF8E8E);
+  color: #fff;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.ogr-header-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid;
+  margin-bottom: 10px;
+}
+.ogr-room-icon {
+  width: 46px; height: 46px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+}
+.ogr-room-info { flex: 1; min-width: 0; }
+.ogr-room-info h2 { margin: 0 0 2px; font-size: 1.05rem; font-weight: 800; }
+.ogr-room-info p { margin: 0; font-size: 0.76rem; color: #b4bcd0; line-height: 1.45; }
+.ogr-room-stats { text-align: center; flex-shrink: 0; }
+.ogr-stat-num { font-size: 1.2rem; font-weight: 900; line-height: 1; }
+.ogr-stat-label { font-size: 0.68rem; color: #b4bcd0; margin-top: 2px; }
+
+/* Unified Seamless Segmented Capsule Tabs */
+.ogr-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  padding: 3px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 12px;
+}
+.ogr-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 6px;
+  min-height: 40px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  color: #b4bcd0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+  font-family: inherit;
+}
+.ogr-tab:hover:not(.active) {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+@media (max-width: 380px) {
+  .ogr-tab {
+    gap: 3px;
+    padding: 0 4px;
+    font-size: 0.72rem;
+  }
+  .ogr-tab svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+.ogr-content { min-height: 200px; }
+.ogr-placeholder {
+  background: rgba(22,33,62,0.6);
+  border: 1px dashed rgba(255,255,255,0.12);
+  border-radius: 20px;
+  padding: 36px 20px;
+  text-align: center;
+}
+.ogr-placeholder-icon { font-size: 3rem; margin-bottom: 12px; }
+.ogr-placeholder h3 { margin: 0 0 8px; font-size: 1.1rem; color: #fff; }
+.ogr-placeholder p { margin: 0 0 16px; font-size: 0.85rem; color: #b4bcd0; line-height: 1.7; }
+.ogr-placeholder-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
